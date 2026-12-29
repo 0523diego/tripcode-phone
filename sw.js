@@ -2,10 +2,10 @@
 // The app is stored whole at install and served from that copy, so it is never half of one version and half of
 // another; a new version takes over the next time the app is opened from closed. Trips are not here: IndexedDB.
 const PREFIX = 'tripcode-phone-';
-const CACHE = PREFIX + 'df26861eae37';
+const CACHE = PREFIX + 'df66e89987d3';
 const TILE_CACHE = PREFIX + 'tiles';
 const TILE_LIMIT = 300;
-const FILES = ["./","./assets/index-BJ0K8JhE.js","./assets/index-CMQoNpUX.css","./index.html","./icon-180.png","./icon-192.png","./icon-512.png","./manifest.webmanifest"];
+const FILES = ["./","./assets/index-B5qx601x.css","./assets/index-DLpVO9Lz.js","./index.html","./icon-180.png","./icon-192.png","./icon-512.png","./manifest.webmanifest"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))));
